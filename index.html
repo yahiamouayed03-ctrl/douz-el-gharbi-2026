@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="الموقع الرسمي لدورة دوز الغربي 2026 لكرة القدم">
+<title>دوز الغربي 2026 | Football Tournament</title>
+<style>
+:root{--bg:#07100d;--card:#101b16;--card2:#15231d;--gold:#e6b85c;--gold2:#f7d98b;--text:#f7f4ec;--muted:#aeb8b1;--line:#26372f;--green:#1e5b43;--danger:#d9534f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(circle at 80% 0%,#173d2d 0,#07100d 38%),var(--bg);color:var(--text);line-height:1.7}
+a{color:inherit;text-decoration:none}.container{width:min(1180px,92%);margin:auto}
+header{position:sticky;top:0;z-index:50;background:rgba(7,16,13,.88);backdrop-filter:blur(14px);border-bottom:1px solid #26372f}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:.5px}.brand b{color:var(--gold);display:block;font-size:20px}.brand small{color:var(--muted)}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}nav a{color:#dce4df;font-size:14px}nav a:hover{color:var(--gold)}
+.btn{border:0;border-radius:12px;padding:11px 18px;background:linear-gradient(135deg,var(--gold),#b9852c);color:#10130f;font-weight:800;cursor:pointer;display:inline-block}.btn.ghost{background:transparent;color:var(--gold2);border:1px solid #70572b}.btn.danger{background:var(--danger);color:#fff}
+.hero{min-height:600px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(7,16,13,.15),rgba(7,16,13,.96)),radial-gradient(circle at 70% 45%,rgba(230,184,92,.17),transparent 25%),linear-gradient(135deg,#0c2118,#07100d 60%,#211a0d)}
+.hero:after{content:"";position:absolute;inset:auto -10% -180px;height:400px;background:#c39142;opacity:.08;border-radius:50% 50% 0 0/35% 35% 0 0;transform:rotate(-4deg)}
+.hero-content{position:relative;z-index:2;text-align:center;max-width:850px}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px}.hero h1{font-size:clamp(44px,8vw,88px);line-height:1;margin:14px 0;color:#fff}.hero h1 span{color:var(--gold)}.hero p{color:#d2d8d4;font-size:18px}.countdown{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px 0}
+.prediction-box{width:min(620px,100%);margin:12px auto 28px;padding:18px;border:1px solid rgba(230,184,92,.35);background:rgba(10,20,15,.72);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.prediction-title{font-size:20px;font-weight:900;color:var(--gold2);margin-bottom:3px}
+.prediction-subtitle{color:#d7ded9;margin-bottom:13px}
+.prediction-controls{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.prediction-controls input{width:70px;padding:11px;text-align:center;font-size:22px;font-weight:900;background:#0a1510;color:#fff;border:1px solid #4a604f;border-radius:10px}
+.prediction-controls>span{font-size:24px;color:var(--gold);font-weight:900}
+.prediction-result{margin-top:12px;color:#cfd8d2;font-size:14px;min-height:24px}
+.time{background:rgba(255,255,255,.06);border:1px solid #33473d;border-radius:14px;padding:10px 18px;min-width:90px}.time strong{display:block;font-size:25px;color:var(--gold2)}.time small{color:var(--muted)}
+section{padding:80px 0}.section-title{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.section-title h2{font-size:32px;margin:0}.section-title p{color:var(--muted);margin:0}
+.grid{display:grid;gap:18px}.grid3{grid-template-columns:repeat(3,1fr)}.grid4{grid-template-columns:repeat(4,1fr)}.card{background:linear-gradient(145deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 12px 35px rgba(0,0,0,.15)}
+.stat strong{font-size:30px;color:var(--gold);display:block}.stat span{color:var(--muted)}
+.match{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;gap:15px}.team{font-weight:800}.score{font-size:28px;color:var(--gold2);font-weight:900}.meta{font-size:13px;color:var(--muted);margin-top:5px}.badge{display:inline-block;padding:4px 9px;border-radius:99px;background:#1b3b2d;color:#bce2cd;font-size:12px}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:16px}.table{width:100%;border-collapse:collapse;min-width:650px}.table th,.table td{padding:13px;border-bottom:1px solid var(--line);text-align:center}.table th{background:#18281f;color:var(--gold2)}.table tr:last-child td{border:0}
+.team-card{text-align:center}.crest{width:74px;height:74px;border-radius:50%;display:grid;place-items:center;margin:0 auto 12px;background:linear-gradient(145deg,#213e30,#0b1711);border:2px solid #4b644f;font-weight:900;color:var(--gold)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tab{padding:9px 15px;border-radius:10px;border:1px solid var(--line);background:#0d1813;color:#c9d1cc;cursor:pointer}.tab.active{background:var(--gold);color:#10130f}
+.news p{color:var(--muted)}.sponsor{display:flex;align-items:center;justify-content:center;min-height:130px;text-align:center}
+footer{border-top:1px solid var(--line);padding:35px 0;color:var(--muted)}.footer-flex{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.admin{display:none}.admin.open{display:block}.form{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.form input,.form select,.form textarea{width:100%;background:#0a1510;border:1px solid #30443a;border-radius:10px;color:#fff;padding:12px}.form textarea{min-height:100px;grid-column:1/-1}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.notice{padding:14px;border-radius:12px;background:#2a2414;border:1px solid #6b5529;color:#f0dca8;margin-bottom:20px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;place-items:center;z-index:100}.modal.show{display:grid}.modal-box{width:min(460px,90%);background:#111d17;border:1px solid var(--line);border-radius:18px;padding:25px}
+@media(max-width:850px){nav{display:none}.grid3,.grid4{grid-template-columns:1fr 1fr}.hero{min-height:540px}}
+@media(max-width:560px){.grid3,.grid4{grid-template-columns:1fr}.form{grid-template-columns:1fr}.section-title{display:block}.section-title p{margin-top:8px}.match{grid-template-columns:1fr}.score{order:2}.hero h1{font-size:50px}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#home"><b>DOUZ EL GHARBI 2026</b><small>Football Tournament</small></a>
+<nav><a href="#matches">المباريات</a><a href="#standings">الترتيب</a><a href="#teams">الفرق</a><a href="#scorers">الهدافون</a><a href="#news">الأخبار</a><a href="#sponsors">الرعاة</a></nav>
+<button class="btn" onclick="openAdmin()">Admin</button>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="container hero-content">
+<div class="eyebrow">دورة دوز الغربي 2026</div>
+<h1>THE SPIRIT OF <span>FOOTBALL</span></h1>
+<p>المنافسة، الوفاء، ولمّ الشمل… من دوز إلى كل محبي كرة القدم.</p>
+<div class="countdown" id="countdown"></div>
+
+<div class="prediction-box">
+  <div class="prediction-title">🔮 تكهّن بنتيجة النهائي</div>
+  <div class="prediction-subtitle">تونس 🇹🇳 ضد بلجيكيا 🇧🇪</div>
+  <div class="prediction-controls" style="margin-bottom:10px">
+    <input id="predFirstName" type="text" placeholder="الاسم" aria-label="الاسم" style="width:140px;font-size:16px">
+    <input id="predLastName" type="text" placeholder="اللقب" aria-label="اللقب" style="width:140px;font-size:16px">
+  </div>
+  <div class="prediction-controls">
+    <input id="predTunisia" type="number" min="0" max="20" value="2" aria-label="أهداف تونس">
+    <span>:</span>
+    <input id="predBelgium" type="number" min="0" max="20" value="1" aria-label="أهداف بلجيكيا">
+    <button class="btn" onclick="submitPrediction()">أرسل توقّعك</button>
+  </div>
+  <div id="predictionResult" class="prediction-result"></div>
+</div>
+
+<a class="btn" href="#matches">اكتشف برنامج البطولة</a>
+</div></section>
+
+<section><div class="container grid grid4" id="stats"></div></section>
+
+<section id="matches"><div class="container">
+<div class="section-title"><div><h2>⚽ المباريات</h2><p>النتائج والبرنامج</p></div></div>
+<div class="tabs" id="matchTabs"></div><div class="grid" id="matchesList"></div>
+</div></section>
+
+<section id="standings"><div class="container">
+<div class="section-title"><div><h2>🏆 ترتيب المجموعات</h2><p>نظام النقاط والأهداف</p></div></div>
+<div class="tabs" id="groupTabs"></div><div id="standingsBox"></div>
+</div></section>
+
+<section id="teams"><div class="container">
+<div class="section-title"><div><h2>🌍 الفرق</h2><p>منتخبات دورة دوز الغربي</p></div></div>
+<div class="grid grid4" id="teamsList"></div>
+</div></section>
+
+<section id="scorers"><div class="container">
+<div class="section-title"><div><h2>🥇 الهدافون</h2><p>أفضل الهدافين</p></div></div>
+<div class="table-wrap"><table class="table"><thead><tr><th>#</th><th>اللاعب</th><th>الفريق</th><th>الأهداف</th></tr></thead><tbody id="scorersList"></tbody></table></div>
+</div></section>
+
+<section id="news"><div class="container">
+<div class="section-title"><div><h2>📰 أخبار الدورة</h2><p>آخر المستجدات</p></div></div>
+<div class="grid grid3">
+<article class="card news"><span class="badge">FINAL</span><h3>المباراة النهائية</h3><p>بلجيكيا 🇧🇪 ضد تونس 🇹🇳 — الأربعاء 12/08/2026، الساعة 19:30، ملعب غليسية.</p></article>
+<article class="card news"><span class="badge">HOMMAGE</span><h3>دورة الوفاء</h3><p>كرة القدم هنا تجمع الأصدقاء وتخلّد ذكرى أبناء الجهة وتسترجع أجمل ذكريات الأمس.</p></article>
+<article class="card news"><span class="badge">AWARD</span><h3>جائزة أفضل لاعب</h3><p>جائزة «سحر العطور» لأفضل لاعب في المباراة تقديراً للتألق والروح الرياضية.</p></article>
+</div></div></section>
+
+<section id="sponsors"><div class="container">
+<div class="section-title"><div><h2>🤝 الرعاة والمساندون</h2><p>شكراً لكل من دعم الدورة</p></div></div>
+<div class="grid grid3"><div class="card sponsor"><div><h2>سحر العطور</h2><p>مساند رسمي</p></div></div><div class="card sponsor"><div><h2>دوز الغربي</h2><p>Football • Community • Memories</p></div></div><div class="card sponsor"><div><div class="crest">D26</div><p>Douz El Gharbi 2026</p></div></div></div>
+</div></section>
+
+<section class="admin" id="adminPanel"><div class="container"><div class="section-title"><div><h2>⚙️ لوحة التحكم</h2><p>تعديل البيانات محلياً على هذا الجهاز</p></div></div>
+<div class="notice">هذه النسخة تعمل بدون قاعدة بيانات. لتعديل النتائج، عدّل البيانات من الكود أو اربطها لاحقاً بقاعدة بيانات مثل Firebase/Supabase.</div>
+<div class="card" style="margin-bottom:18px"><h3>🔮 قائمة توقّعات النهائي</h3>
+<p style="color:var(--muted)">تظهر هنا التوقعات المسجلة على هذا المتصفح/الجهاز.</p>
+<div class="table-wrap"><table class="table"><thead><tr><th>#</th><th>الاسم واللقب</th><th>تونس</th><th>بلجيكيا</th><th>التوقع</th><th>وقت الإرسال</th><th>إجراء</th></tr></thead><tbody id="predictionsList"></tbody></table></div>
+<div class="actions"><button class="btn danger" onclick="clearPredictions()">حذف كل التوقعات</button></div>
+</div>
+<div class="card"><h3>إضافة مباراة</h3><div class="form"><input id="mDate" placeholder="التاريخ مثال 12/08/2026"><input id="mTime" placeholder="الساعة 19:30"><input id="mTeam1" placeholder="الفريق الأول"><input id="mTeam2" placeholder="الفريق الثاني"><input id="mScore1" type="number" placeholder="نتيجة 1"><input id="mScore2" type="number" placeholder="نتيجة 2"><input id="mStage" placeholder="الدور / المجموعة"><input id="mVenue" placeholder="الملعب"></div><div class="actions"><button class="btn" onclick="addMatch()">إضافة</button><button class="btn ghost" onclick="resetData()">استرجاع البيانات الأصلية</button></div></div>
+</div></section>
+</main>
+
+<footer><div class="container footer-flex"><div><b style="color:var(--gold)">DOUZ EL GHARBI 2026</b><br>Football Tournament</div><div>© 2026 — جميع الحقوق محفوظة</div></div></footer>
+
+<div class="modal" id="modal"><div class="modal-box"><h3>دخول لوحة التحكم</h3><p style="color:var(--muted)">كلمة المرور الافتراضية: <b>douz2026</b></p><input id="pass" type="password" placeholder="كلمة المرور" style="width:100%;padding:12px;background:#0a1510;border:1px solid #30443a;color:#fff;border-radius:10px"><div class="actions"><button class="btn" onclick="login()">دخول</button><button class="btn ghost" onclick="closeModal()">إلغاء</button></div></div></div>
+
+<script>
+const originalMatches=[
+["25/07/2026","18:30","المكسيك","كولومبيا","2","4","المجموعة 1","ملعب غليسية"],
+["25/07/2026","19:30","الأوروغواي","الباراغواي","2","3","المجموعة 1","ملعب غليسية"],
+["27/07/2026","18:30","المكسيك","الباراغواي","1","3","المجموعة 1","ملعب غليسية"],
+["27/07/2026","19:30","كولومبيا","الأوروغواي","3","3","المجموعة 1","ملعب غليسية"],
+["28/07/2026","18:30","الجزائر","تونس","2","2","المجموعة 2","ملعب غليسية"],
+["28/07/2026","19:30","المغرب","مصر","2","4","المجموعة 2","ملعب غليسية"],
+["30/07/2026","18:30","تونس","المغرب","3","1","المجموعة 2","ملعب غليسية"],
+["30/07/2026","19:30","مصر","الجزائر","2","3","المجموعة 2","ملعب غليسية"],
+["31/07/2026","18:30","فلسطين","قطر","2","0","المجموعة 3","ملعب غليسية"],
+["31/07/2026","19:30","السعودية","الأردن","0","3","المجموعة 3","ملعب غليسية"],
+["02/08/2026","18:30","السعودية","قطر","2","2","المجموعة 3","ملعب غليسية"],
+["02/08/2026","19:30","الأردن","فلسطين","2","3","المجموعة 3","ملعب غليسية"],
+["03/08/2026","18:30","هولندا","بلجيكيا","2","1","المجموعة 4","ملعب غليسية"],
+["03/08/2026","19:30","إسبانيا","إنجلترا","4","2","المجموعة 4","ملعب غليسية"],
+["04/08/2026","18:30","هولندا","إنجلترا","1","6","المجموعة 4","ملعب غليسية"],
+["04/08/2026","19:30","بلجيكيا","إسبانيا","5","3","المجموعة 4","ملعب غليسية"],
+["12/08/2026","19:30","بلجيكيا","تونس","-","-","النهائي","ملعب غليسية"]
+];
+let matches=JSON.parse(localStorage.getItem("douzMatches")||"null")||originalMatches;
+const groups={
+"المجموعة 1":["المكسيك","كولومبيا","الأوروغواي","الباراغواي"],
+"المجموعة 2":["الجزائر","تونس","المغرب","مصر"],
+"المجموعة 3":["فلسطين","قطر","السعودية","الأردن"],
+"المجموعة 4":["هولندا","بلجيكيا","إسبانيا","إنجلترا"]
+};
+let activeGroup="المجموعة 1", activeTab="الكل";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function renderStats(){document.getElementById("stats").innerHTML=[["16","مباراة مكتملة"],["4","مجموعات"],["16","منتخباً"],["12/08","موعد النهائي"]].map(x=>`<div class="card stat"><strong>${x[0]}</strong><span>${x[1]}</span></div>`).join("")}
+function renderMatchTabs(){let stages=["الكل","المجموعة 1","المجموعة 2","المجموعة 3","المجموعة 4","النهائي"];document.getElementById("matchTabs").innerHTML=stages.map(x=>`<button class="tab ${activeTab===x?"active":""}" onclick="activeTab='${x}';renderMatches()">${x}</button>`).join("")}
+function renderMatches(){renderMatchTabs();let arr=activeTab==="الكل"?matches:matches.filter(m=>m[6]===activeTab);document.getElementById("matchesList").innerHTML=arr.map(m=>`<div class="card match"><div><div class="team">${esc(m[2])}</div><div class="meta">${esc(m[0])} • ${esc(m[1])}</div></div><div><div class="score">${m[4]} : ${m[5]}</div><div class="meta">${esc(m[6])} • ${esc(m[7])}</div></div><div><div class="team">${esc(m[3])}</div><div class="meta"><span class="badge">${m[4]==="-"?"مقرر":"نهائي"}</span></div></div></div>`).join("")}
+function calcTable(g){let rows={};groups[g].forEach(t=>rows[t]={team:t,p:0,w:0,d:0,l:0,gf:0,ga:0,pts:0});matches.filter(m=>m[6]===g&&m[4]!=="-").forEach(m=>{let a=rows[m[2]],b=rows[m[3]],x=+m[4],y=+m[5];if(!a||!b)return;a.p++;b.p++;a.gf+=x;a.ga+=y;b.gf+=y;b.ga+=x;if(x>y){a.w++;a.pts+=3;b.l++}else if(x<y){b.w++;b.pts+=3;a.l++}else{a.d++;b.d++;a.pts++;b.pts++}});return Object.values(rows).sort((a,b)=>b.pts-a.pts||(b.gf-b.ga)-(a.gf-a.ga)||b.gf-a.gf)}
+function renderStandings(){document.getElementById("groupTabs").innerHTML=Object.keys(groups).map(x=>`<button class="tab ${activeGroup===x?"active":""}" onclick="activeGroup='${x}';renderStandings()">${x}</button>`).join("");let r=calcTable(activeGroup);document.getElementById("standingsBox").innerHTML=`<div class="table-wrap"><table class="table"><thead><tr><th>#</th><th>الفريق</th><th>لعب</th><th>ف</th><th>ت</th><th>خ</th><th>له</th><th>عليه</th><th>+/-</th><th>نقاط</th></tr></thead><tbody>${r.map((x,i)=>`<tr><td>${i+1}</td><td><b>${esc(x.team)}</b></td><td>${x.p}</td><td>${x.w}</td><td>${x.d}</td><td>${x.l}</td><td>${x.gf}</td><td>${x.ga}</td><td>${x.gf-x.ga}</td><td><b>${x.pts}</b></td></tr>`).join("")}</tbody></table></div>`}
+const teams=[...new Set(Object.values(groups).flat()),"بلجيكيا","تونس"].filter((x,i,a)=>a.indexOf(x)===i);
+function renderTeams(){document.getElementById("teamsList").innerHTML=teams.map(t=>`<div class="card team-card"><div class="crest">${esc(t.slice(0,2))}</div><h3>${esc(t)}</h3><p style="color:var(--muted)">دورة دوز الغربي 2026</p></div>`).join("")}
+function renderScorers(){let data=[["—","سيتم تحديثها","—","—"]];document.getElementById("scorersList").innerHTML=data.map(x=>`<tr>${x.map(y=>`<td>${y}</td>`).join("")}</tr>`).join("")}
+function addMatch(){let m=[mDate.value,mTime.value,mTeam1.value,mTeam2.value,mScore1.value||"-",mScore2.value||"-",mStage.value||"مباراة",mVenue.value||"ملعب غليسية"];if(!m[0]||!m[2]||!m[3])return alert("أدخل التاريخ والفريقين على الأقل");matches.push(m);localStorage.setItem("douzMatches",JSON.stringify(matches));renderMatches();renderStandings();alert("تمت إضافة المباراة")}
+function resetData(){if(confirm("استرجاع البيانات الأصلية؟")){matches=JSON.parse(JSON.stringify(originalMatches));localStorage.setItem("douzMatches",JSON.stringify(matches));renderMatches();renderStandings()}}
+function openAdmin(){document.getElementById("modal").classList.add("show")}function closeModal(){document.getElementById("modal").classList.remove("show")}
+function login(){if(document.getElementById("pass").value==="douz2026"){closeModal();document.getElementById("adminPanel").classList.add("open");renderPredictions();location.hash="admin"}else alert("كلمة المرور غير صحيحة")}
+function getPredictions(){
+  try{return JSON.parse(localStorage.getItem("douzPredictions")||"[]")}catch(e){return []}
+}
+function submitPrediction(){
+  const first=document.getElementById("predFirstName").value.trim();
+  const last=document.getElementById("predLastName").value.trim();
+  const a=Math.max(0,parseInt(document.getElementById("predTunisia").value||0));
+  const b=Math.max(0,parseInt(document.getElementById("predBelgium").value||0));
+  const result=document.getElementById("predictionResult");
+  if(!first||!last){
+    result.textContent="⚠️ الرجاء إدخال الاسم واللقب قبل إرسال التوقع.";
+    return;
+  }
+  const predictions=getPredictions();
+  const item={
+    id:Date.now(),
+    firstName:first,
+    lastName:last,
+    tunisia:a,
+    belgium:b,
+    time:new Date().toLocaleString("ar-TN")
+  };
+  predictions.push(item);
+  localStorage.setItem("douzPredictions",JSON.stringify(predictions));
+  let msg=`${first} ${last} — توقّعك: تونس ${a} : ${b} بلجيكيا 🇹🇳🇧🇪`;
+  if(a>b) msg+=` — تتوقع تتويج تونس 🏆`;
+  else if(b>a) msg+=` — تتوقع تتويج بلجيكيا 🏆`;
+  else msg+=` — تتوقع التعادل وركلات الترجيح ⚽`;
+  result.textContent="✅ تم إرسال توقعك بنجاح — "+msg;
+  renderPredictions();
+}
+function renderPredictions(){
+  const box=document.getElementById("predictionsList");
+  if(!box)return;
+  const arr=getPredictions();
+  if(!arr.length){
+    box.innerHTML='<tr><td colspan="7">لا توجد توقعات حتى الآن</td></tr>';
+    return;
+  }
+  box.innerHTML=arr.map((p,i)=>{
+    const winner=p.tunisia>p.belgium?"تونس 🏆":p.belgium>p.tunisia?"بلجيكيا 🏆":"تعادل / ترجيح ⚽";
+    return `<tr>
+      <td>${i+1}</td>
+      <td><b>${esc(p.firstName)} ${esc(p.lastName)}</b></td>
+      <td>${p.tunisia}</td><td>${p.belgium}</td>
+      <td>${winner}</td><td>${esc(p.time)}</td>
+      <td><button class="btn danger" style="padding:6px 10px" onclick="deletePrediction(${p.id})">حذف</button></td>
+    </tr>`;
+  }).join("");
+}
+function deletePrediction(id){
+  if(!confirm("حذف هذا التوقع؟"))return;
+  const arr=getPredictions().filter(p=>p.id!==id);
+  localStorage.setItem("douzPredictions",JSON.stringify(arr));
+  renderPredictions();
+}
+function clearPredictions(){
+  if(!confirm("حذف جميع التوقعات؟"))return;
+  localStorage.removeItem("douzPredictions");
+  renderPredictions();
+}
+function loadPrediction(){
+  const arr=getPredictions();
+  if(!arr.length)return;
+  const p=arr[arr.length-1];
+  document.getElementById("predFirstName").value=p.firstName;
+  document.getElementById("predLastName").value=p.lastName;
+  document.getElementById("predTunisia").value=p.tunisia;
+  document.getElementById("predBelgium").value=p.belgium;
+  document.getElementById("predictionResult").textContent=`🔮 آخر توقع محفوظ: ${p.firstName} ${p.lastName} — تونس ${p.tunisia} : ${p.belgium} بلجيكيا`;
+}
+function countdown(){let target=new Date("2026-08-12T19:30:00+01:00"),now=new Date(),d=target-now;if(d<=0){document.getElementById("countdown").innerHTML='<div class="time"><strong>LIVE</strong><small>النهائي</small></div>';return}let days=Math.floor(d/86400000),h=Math.floor(d/3600000)%24,min=Math.floor(d/60000)%60,sec=Math.floor(d/1000)%60;document.getElementById("countdown").innerHTML=[[days,"يوم"],[h,"ساعة"],[min,"دقيقة"],[sec,"ثانية"]].map(x=>`<div class="time"><strong>${x[0]}</strong><small>${x[1]}</small></div>`).join("")}
+renderStats();renderMatches();renderStandings();renderTeams();renderScorers();loadPrediction();renderPredictions();countdown();setInterval(countdown,1000);
+</script>
+</body>
+</html>
